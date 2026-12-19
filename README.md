@@ -1,12 +1,8 @@
 # Aoi Senju
 
-I co-founded Colabra in 2021 and lead product development and enterprise sales. We started with software for research labs and now build AI that helps private equity firms evaluate acquisitions.
+I co-founded Colabra, where our team has built AI software used by research labs and private-equity teams. My work includes fundraising, product development, and enterprise sales. I enjoy building ambitious products and getting them into customers' hands.
 
-Suppose a subsidiary takes out a loan and its parent company guarantees it. The same debt can show up in both companies’ records. Colabra links the guarantee to the loan and shows the buyer where each figure came from, so they can see who owes what without counting the debt twice.
-
-At Princeton, I made the carbon foam electrodes for a [zinc-bromine battery](https://doi.org/10.1039/C6EE02782B) that worked without pumps or a membrane. I went on to develop batteries at 24M and taught myself machine learning at night.
-
-My first company, Jumpstart Energy, used credit data and local weather to estimate the risk of default on residential solar loans. After selling Jumpstart, I built credit and fraud models at Mission Lane.
+Before Colabra, I studied chemical and biological engineering at Princeton, worked in battery development at 24M Technologies, founded and sold Jumpstart Energy, and built the first-generation fraud model we deployed at Mission Lane.
 
 ## Selected projects
 
