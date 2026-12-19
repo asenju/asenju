@@ -13,6 +13,7 @@ Before Colabra, I studied chemical and biological engineering at Princeton, work
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/asenju/isochronic/a2776e97d3538e049470e09573504b794d270eaa/docs/preview.png">
     <img src="https://raw.githubusercontent.com/asenju/isochronic/a2776e97d3538e049470e09573504b794d270eaa/docs/demo.gif" alt="The map expands as the time limit for a transit trip in New York changes from 25 to 60 minutes.">
   </picture>
+</a>
 
 **[Live Transcript](https://github.com/asenju/live-transcript)** picks up questions during a call and checks what you said in earlier meetings against the code on GitHub. In this example, a customer remembers a 30-day limit on audit logs. The code says 365. The app shows both sources and prompts you to verify what’s running in production.
 
@@ -30,5 +31,3 @@ Before Colabra, I studied chemical and biological engineering at Princeton, work
 **[Table Copy](https://github.com/asenju/table-copy-extension)** collects rows from web tables, including tables that load more rows as you scroll. Choose the columns you need and paste them into a spreadsheet, or export the data as CSV, JSON or Markdown.
 
 **[Tab Packs](https://github.com/asenju/tab-packs-extension)** saves a Chrome window as a bookmark folder and closes the tabs. Reopen the pack in a new window to restore your pins and tab groups, or copy a few links as a Markdown list.
-
-</a>
