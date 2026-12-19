@@ -11,6 +11,11 @@ I build Mac apps and browser tools. You can run each of these projects locally.
 - With [Rollcall](https://github.com/asenju/Rollcall) in the menu bar, you can see which Codex and Claude Code sessions need an answer.
 - [Dockfold](https://github.com/asenju/Dockfold) groups apps in the Dock and puts minimized windows from different apps in one list.
 
+<p align="center">
+  <a href="https://github.com/asenju/Rollcall"><img src="https://raw.githubusercontent.com/asenju/Rollcall/ff59c207764116f7ac766d01064989626ac6b9ac/docs/rollcall.png" width="40%" alt="Rollcall shows which coding sessions are running and which need input."></a>
+  <a href="https://github.com/asenju/Dockfold"><img src="https://raw.githubusercontent.com/asenju/Dockfold/3e9281182341edffe9974633d420fd2d96ca643a/docs/preview.png" width="51%" alt="Dockfold shows minimized windows and two groups of apps outlined in the Dock."></a>
+</p>
+
 ## Browser tools
 
 - [Table Copy](https://github.com/asenju/table-copy-extension) lets you pick columns from a web table and paste them into a spreadsheet.
