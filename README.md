@@ -8,8 +8,6 @@ Before Colabra, I studied chemical and biological engineering at Princeton, work
 
 **[Live Transcript](https://github.com/asenju/live-transcript)** picks up questions during a call and checks what you said in earlier meetings against the code on GitHub. In this example, a customer remembers a 30-day limit on audit logs. The code says 365. The app shows both sources and prompts you to verify what’s running in production.
 
-[![Live Transcript compares a previous call with a setting on GitHub and prompts the speaker to check the deployed value.](https://raw.githubusercontent.com/asenju/live-transcript/94f7bacb348a9816ab6183a473b93a97fbb02c27/docs/images/live-answer.png)](https://github.com/asenju/live-transcript)
-
 **[Which Draft](https://github.com/asenju/which-draft)** lets you compare two AI models or give the same model different writing instructions. Read the drafts side by side, pick the one you’d use and then reveal which model or prompt produced it.
 
 **[Rollcall](https://github.com/asenju/Rollcall)** tracks Codex and Claude Code sessions in the Mac menu bar. If you step away while several tasks are running, you can see what finished, what failed and which questions need an answer.
