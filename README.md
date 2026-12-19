@@ -6,6 +6,14 @@ Before Colabra, I studied chemical and biological engineering at Princeton, work
 
 ## Selected projects
 
+**[Isochronic](https://github.com/asenju/isochronic)** maps the neighborhoods you can reach within a given travel time in Greater New York and the San Francisco Bay Area. Move the pin, switch from driving to transit or compare the same commute at midday and rush hour.
+
+<a href="https://github.com/asenju/isochronic">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/asenju/isochronic/a2776e97d3538e049470e09573504b794d270eaa/docs/preview.png">
+    <img src="https://raw.githubusercontent.com/asenju/isochronic/a2776e97d3538e049470e09573504b794d270eaa/docs/demo.gif" alt="The map expands as the time limit for a transit trip in New York changes from 25 to 60 minutes.">
+  </picture>
+
 **[Live Transcript](https://github.com/asenju/live-transcript)** picks up questions during a call and checks what you said in earlier meetings against the code on GitHub. In this example, a customer remembers a 30-day limit on audit logs. The code says 365. The app shows both sources and prompts you to verify what’s running in production.
 
 **[Which Draft](https://github.com/asenju/which-draft)** lets you compare two AI models or give the same model different writing instructions. Read the drafts side by side, pick the one you’d use and then reveal which model or prompt produced it.
@@ -23,11 +31,4 @@ Before Colabra, I studied chemical and biological engineering at Princeton, work
 
 **[Tab Packs](https://github.com/asenju/tab-packs-extension)** saves a Chrome window as a bookmark folder and closes the tabs. Reopen the pack in a new window to restore your pins and tab groups, or copy a few links as a Markdown list.
 
-**[Isochronic](https://github.com/asenju/isochronic)** maps the neighborhoods you can reach within a given travel time in Greater New York and the San Francisco Bay Area. Move the pin, switch from driving to transit or compare the same commute at midday and rush hour.
-
-<a href="https://github.com/asenju/isochronic">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/asenju/isochronic/a2776e97d3538e049470e09573504b794d270eaa/docs/preview.png">
-    <img src="https://raw.githubusercontent.com/asenju/isochronic/a2776e97d3538e049470e09573504b794d270eaa/docs/demo.gif" alt="The map expands as the time limit for a transit trip in New York changes from 25 to 60 minutes.">
-  </picture>
 </a>
