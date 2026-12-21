@@ -31,4 +31,13 @@ Before Colabra, I studied chemical and biological engineering at Princeton, work
 
 **[Tab Packs](https://github.com/asenju/tab-packs-extension)** saves a Chrome window as a bookmark folder and closes the tabs. Reopen the pack in a new window to restore your pins and tab groups, or copy a few links as a Markdown list.
 
+**[Guided Listening](https://github.com/asenju/guided-listening)** helps you follow the oboe, clarinet and basset horn in the Adagio from Mozart’s Gran Partita. Each instrument has its own bird, and the waves move with the bass. The score and short listening notes keep time with the recording. The project also has pieces by Chopin and Beethoven.
+
+<a href="https://github.com/asenju/guided-listening">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/asenju/guided-listening/1fc9000a2cb201da956bcae47a1afaeabb547ad3/docs/adagio.jpg">
+    <img src="https://raw.githubusercontent.com/asenju/guided-listening/1fc9000a2cb201da956bcae47a1afaeabb547ad3/docs/adagio.webp" alt="Three birds trace the oboe, clarinet and basset horn above the sea while a listening note and the score move in time with the music.">
+  </picture>
+</a>
+
 </a>
