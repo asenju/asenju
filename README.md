@@ -4,6 +4,8 @@ I co-founded Colabra, where our team has built AI software used by research labs
 
 Before Colabra, I studied chemical and biological engineering at Princeton, worked in battery development at 24M Technologies, founded and sold Jumpstart Energy, and built the first-generation fraud model we deployed at Mission Lane.
 
+[Website](https://www.aoisenju.com/) · [LinkedIn](https://www.linkedin.com/in/asenju/) · [Colabra](https://www.colabra.ai/)
+
 ## Selected projects
 
 **[Isochronic](https://github.com/asenju/isochronic)** maps the neighborhoods you can reach within a given travel time in Greater New York and the San Francisco Bay Area. Move the pin, switch from driving to transit or compare the same commute at midday and rush hour.
