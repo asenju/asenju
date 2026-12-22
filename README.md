@@ -15,6 +15,7 @@ Before Colabra, I studied chemical and biological engineering at Princeton, work
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/asenju/isochronic/a2776e97d3538e049470e09573504b794d270eaa/docs/preview.png">
     <img src="https://raw.githubusercontent.com/asenju/isochronic/a2776e97d3538e049470e09573504b794d270eaa/docs/demo.gif" alt="The map expands as the time limit for a transit trip in New York changes from 25 to 60 minutes.">
   </picture>
+</a>
 
 **[Live Transcript](https://github.com/asenju/live-transcript)** picks up questions during a call and checks what you said in earlier meetings against the code on GitHub. In this example, a customer remembers a 30-day limit on audit logs. The code says 365. The app shows both sources and prompts you to verify what’s running in production.
 
@@ -40,6 +41,4 @@ Before Colabra, I studied chemical and biological engineering at Princeton, work
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/asenju/guided-listening/1fc9000a2cb201da956bcae47a1afaeabb547ad3/docs/adagio.jpg">
     <img src="https://raw.githubusercontent.com/asenju/guided-listening/1fc9000a2cb201da956bcae47a1afaeabb547ad3/docs/adagio.webp" alt="Three birds trace the oboe, clarinet and basset horn above the sea while a listening note and the score move in time with the music.">
   </picture>
-</a>
-
 </a>
