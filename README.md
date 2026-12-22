@@ -31,3 +31,12 @@ Before Colabra, I studied chemical and biological engineering at Princeton, work
 **[Table Copy](https://github.com/asenju/table-copy-extension)** collects rows from web tables, including tables that load more rows as you scroll. Choose the columns you need and paste them into a spreadsheet, or export the data as CSV, JSON or Markdown.
 
 **[Tab Packs](https://github.com/asenju/tab-packs-extension)** saves a Chrome window as a bookmark folder and closes the tabs. Reopen the pack in a new window to restore your pins and tab groups, or copy a few links as a Markdown list.
+
+**[Guided Listening](https://github.com/asenju/guided-listening)** uses animation to help people understand classical music and love it more. As a piece plays, the scene moves with the music, the score scrolls along and short notes point out what to listen for. The preview below is from Mozart’s Gran Partita, and there are pieces by Chopin and Beethoven too.
+
+<a href="https://asenju.github.io/guided-listening/adagio/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/asenju/guided-listening/1fc9000a2cb201da956bcae47a1afaeabb547ad3/docs/adagio.jpg">
+    <img src="https://raw.githubusercontent.com/asenju/guided-listening/1fc9000a2cb201da956bcae47a1afaeabb547ad3/docs/adagio.webp" alt="Three birds trace the oboe, clarinet and basset horn above the sea while a listening note and the score move in time with the music.">
+  </picture>
+</a>
